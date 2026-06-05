@@ -147,8 +147,9 @@ Useful resources and dependencies that are used in Space Portfolio.
 
 ## :rocket: Follow Me
 
-[![GitHub followers](https://img.shields.io/github/followers/sanidhyy?style=social&label=Follow&maxAge=2592000)](https://github.com/sanidhyy "Follow Me")
-[![Twitter](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fx.com%2F_sanidhyy)](https://x.com/intent/tweet?text=Check+out+this+amazing+app:&url=https%3A%2F%2Fgithub.com%2Fsanidhyy%2Fspace-portfolio "Tweet")
+[![GitHub followers](https://github.com/EMagesh1408)
+[![Instagram](https://www.instagram.com/actor_magesh1408?igsh=MWVxMnF4ZzduMG5jMA==)
+[![Linkedin](https://www.linkedin.com/in/magesh-kumar-e-b53377380?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ## :books: Learn More
 
