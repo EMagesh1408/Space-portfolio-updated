@@ -1,3 +1,4 @@
+import { BackgroundVideo } from "@/components/sub/background-video";
 import { SkillDataProvider } from "@/components/sub/skill-data-provider";
 import { SkillText } from "@/components/sub/skill-text";
 
@@ -81,16 +82,10 @@ export const Skills = () => {
 
       <div className="w-full h-full absolute">
         <div className="w-full h-full z-[-10] opacity-30 absolute flex items-center justify-center bg-cover">
-          <video
+          <BackgroundVideo
+            src="/videos/skills-bg.webm"
             className="w-full h-auto"
-            preload="false"
-            playsInline
-            loop
-            muted
-            autoPlay
-          >
-            <source src="/videos/skills-bg.webm" type="video/webm" />
-          </video>
+          />
         </div>
       </div>
     </section>

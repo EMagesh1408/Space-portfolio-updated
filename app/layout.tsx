@@ -1,16 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Cedarville_Cursive, Inter } from "next/font/google";
 import type { PropsWithChildren } from "react";
 
 import { Footer } from "@/components/main/footer";
 import { Navbar } from "@/components/main/navbar";
-import { StarsCanvas } from "@/components/main/star-background";
+import { StarsCanvasLazy } from "@/components/main/stars-canvas-lazy";
 import { siteConfig } from "@/config";
 import { cn } from "@/lib/utils";
 
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
+
+const cedarvilleCursive = Cedarville_Cursive({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-cursive",
+});
 
 // Render the site at laptop width (1280px) on phones too, so mobile
 // browsers show the same desktop layout scaled to fit the screen
@@ -31,10 +37,11 @@ export default function RootLayout({ children }: PropsWithChildren) {
       <body
         className={cn(
           "bg-[#030014] overflow-y-scroll overflow-x-hidden",
-          inter.className
+          inter.className,
+          cedarvilleCursive.variable
         )}
       >
-        <StarsCanvas />
+        <StarsCanvasLazy />
         <Navbar />
         {children}
         <Footer />

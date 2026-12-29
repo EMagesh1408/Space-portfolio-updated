@@ -260,7 +260,7 @@ export const PROJECTS = [
     title: "GNC NPTEL Tracking & Management System",
     description:
       "A college-level web application developed to simplify NPTEL course tracking and certificate management at Guru Nanak College. Staff, HODs and administrators manage student records, monitor course progress and verify certificates — with Admin, HOD and Staff dashboards, a separate student portal, Excel bulk student upload, department-based access control, analytics, report exports, activity logs and secure authentication.",
-    image: "/projects/gnc-nptel.png",
+    image: "/projects/gnc-nptel.jpg",
     liveDemo: "https://gnc-nptel-tracking-system.vercel.app/",
     sourceCode: "https://github.com/EMagesh1408/Gnc-nptel-tracking-system",
     tech: [
@@ -279,7 +279,7 @@ export const PROJECTS = [
     title: "Workforce360",
     description:
       "A full-stack employee management application developed based on a real-world requirement. It helps organisations manage employees, attendance, leave requests, teams and daily work activities through role-based dashboards — Admin, Team Head and Employee — with attendance check-in/check-out, leave application and approval, work assignment and status tracking, CSV, Excel and PDF attendance reports, and secure role-based access.",
-    image: "/projects/workforce360.png",
+    image: "/projects/workforce360.jpg",
     liveDemo: "https://workforce360-beta.vercel.app",
     sourceCode: "https://github.com/EMagesh1408/Workforce360",
     tech: [
@@ -298,7 +298,7 @@ export const PROJECTS = [
     title: "Body Life Fitness Center",
     description:
       "A gym management and workout tracking system for a fitness centre — with JWT admin/member roles, live attendance check-in/check-out and a who's-inside view, and a smart weekly workout checklist where remaining exercises stay pending for the next session in the same week. Includes member profiles, daily/weekly/monthly attendance stats, permanent history and an admin panel for member management.",
-    image: "/projects/body-life.png",
+    image: "/projects/body-life.jpg",
     liveDemo: "https://body-life-gym-website.vercel.app",
     sourceCode: "https://github.com/EMagesh1408/BodyLife-Fitness-Center",
     tech: [

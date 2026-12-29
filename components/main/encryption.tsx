@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 
+import { BackgroundVideo } from "@/components/sub/background-video";
 import { slideInFromTop } from "@/lib/motion";
 
 export const Encryption = () => {
@@ -51,16 +52,10 @@ export const Encryption = () => {
       </div>
 
       <div className="w-full flex items-start justify-center absolute">
-        <video
-          loop
-          muted
-          autoPlay
-          playsInline
-          preload="false"
+        <BackgroundVideo
+          src="/videos/encryption-bg.webm"
           className="w-full h-auto"
-        >
-          <source src="/videos/encryption-bg.webm" type="video/webm" />
-        </video>
+        />
       </div>
     </div>
   );
