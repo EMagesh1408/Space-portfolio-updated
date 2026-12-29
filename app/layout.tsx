@@ -13,6 +13,10 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const viewport: Viewport = {
+  // Render the site at laptop width (1280px) on phones too, so mobile
+  // browsers show the same desktop layout scaled to fit the screen
+  // (pinch to zoom), instead of the stacked mobile layout.
+  width: 1280,
   themeColor: "#030014",
 };
 
