@@ -46,7 +46,11 @@ Here is the folder structure of this app.
 ```bash
 space-portfolio/
   |- app/
+    |-- apple-icon.png
+    |-- favicon.ico
     |-- globals.css
+    |-- icon1.png
+    |-- icon2.png
     |-- layout.tsx
     |-- page.tsx
   |- components/
@@ -60,10 +64,12 @@ space-portfolio/
     |-- motion.ts
     |-- utils.ts
   |- public/
-    |-- projects/
-    |-- skills/
-    |-- videos/
+  |- .eslintrc.json
+  |- .gitignore
+  |- eslint.config.mjs
+  |- netlify.toml
   |- next.config.js
+  |- package-lock.json
   |- package.json
   |- postcss.config.js
   |- tailwind.config.ts
@@ -156,6 +162,7 @@ Useful resources and dependencies that are used in Space Portfolio.
 - [tailwindcss](https://www.npmjs.com/package/tailwindcss): ^3.3.0
 - [three](https://www.npmjs.com/package/three): ^0.184.0
 - [typescript](https://www.npmjs.com/package/typescript): ^6
+
 <!--- DEPENDENCIES_END --->
 
 ## :rocket: Follow Me
