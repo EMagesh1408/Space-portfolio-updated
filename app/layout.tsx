@@ -12,11 +12,14 @@ import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
 
+// Render the site at laptop width (1280px) on phones too, so mobile
+// browsers show the same desktop layout scaled to fit the screen
+// (pinch to zoom), instead of the stacked mobile layout.
+// initialScale 0.3 fits a ~1280px-wide layout onto a typical phone
+// screen (~390px) in browsers that honour width + initial-scale.
 export const viewport: Viewport = {
-  // Render the site at laptop width (1280px) on phones too, so mobile
-  // browsers show the same desktop layout scaled to fit the screen
-  // (pinch to zoom), instead of the stacked mobile layout.
   width: 1280,
+  initialScale: 0.3,
   themeColor: "#030014",
 };
 
