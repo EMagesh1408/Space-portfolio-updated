@@ -316,7 +316,7 @@ export const PROJECTS = [
 
 export const FOOTER_DATA = [
   {
-    title: "Community",
+    title: "Connect With Me",
     data: [
       {
         name: "GitHub",
@@ -328,11 +328,6 @@ export const FOOTER_DATA = [
         icon: RxLinkedinLogo,
         link: "https://www.linkedin.com/in/magesh-kumar-e-b53377380?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       },
-    ],
-  },
-  {
-    title: "Social Media",
-    data: [
       {
         name: "Instagram",
         icon: RxInstagramLogo,
@@ -341,22 +336,55 @@ export const FOOTER_DATA = [
     ],
   },
   {
-    title: "About",
+    title: "Quick Links",
+    data: [
+      { name: "About Me", icon: null, link: "#about-me" },
+      { name: "My Skills", icon: null, link: "#skills" },
+      { name: "My Projects", icon: null, link: "#projects" },
+      {
+        name: "Portfolio Source Code",
+        icon: null,
+        link: "https://github.com/EMagesh1408/Space-portfolio-updated",
+      },
+    ],
+  },
+  {
+    title: "My Projects",
     data: [
       {
-        name: "Guru Nanak College",
+        name: "#1 GNC NPTEL Tracking System",
+        icon: null,
+        link: "https://gnc-nptel-tracking-system.vercel.app/",
+      },
+      {
+        name: "#2 Workforce360",
+        icon: null,
+        link: "https://workforce360-beta.vercel.app",
+      },
+      {
+        name: "#3 Body Life Fitness Center",
+        icon: null,
+        link: "https://body-life-gym-website.vercel.app",
+      },
+    ],
+  },
+  {
+    title: "Get in Touch",
+    data: [
+      {
+        name: "magesshelango1408@gmail.com",
+        icon: null,
+        link: "mailto:magesshelango1408@gmail.com",
+      },
+      {
+        name: "Guru Nanak College, Chennai",
         icon: null,
         link: "https://www.gurunanakcollege.edu.in",
       },
       {
-        name: "My Projects",
+        name: "All GitHub Repositories",
         icon: null,
         link: "https://github.com/EMagesh1408?tab=repositories",
-      },
-      {
-        name: "Contact Me",
-        icon: null,
-        link: "mailto:magesshelango1408@gmail.com",
       },
     ],
   },
