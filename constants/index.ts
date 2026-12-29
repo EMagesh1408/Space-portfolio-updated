@@ -256,25 +256,61 @@ export const OTHER_SKILL = [
 
 export const PROJECTS = [
   {
-    title: "Modern Next.js 14 Portfolio",
+    rank: "#1",
+    title: "GNC NPTEL Tracking & Management System",
     description:
-      'Embark on a journey through my professional evolution with the "Modern Next.js Portfolio" - a dynamic showcase of my skills, experiences, and passion for web development. Crafted with precision and powered by Next.js, this portfolio is more than just a static display; it\'s an immersive experience that reflects the cutting edge of modern web technologies.',
-    image: "/projects/project-1.png",
-    link: "https://github.com/EMagesh1408",
+      "A college-level web application developed to simplify NPTEL course tracking and certificate management at Guru Nanak College. Staff, HODs and administrators manage student records, monitor course progress and verify certificates — with Admin, HOD and Staff dashboards, a separate student portal, Excel bulk student upload, department-based access control, analytics, report exports, activity logs and secure authentication.",
+    image: "/projects/gnc-nptel.png",
+    liveDemo: "https://gnc-nptel-tracking-system.vercel.app/",
+    sourceCode: "https://github.com/EMagesh1408/Gnc-nptel-tracking-system",
+    tech: [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "Supabase (PostgreSQL)",
+      "JWT",
+      "Recharts",
+    ],
   },
   {
-    title: "Interactive Cards Portfolio",
+    rank: "#2",
+    title: "Workforce360",
     description:
-      'Step into the extraordinary world of my professional journey through the "Interactive Cards Portfolio" - an innovative and visually captivating platform that redefines the traditional portfolio experience. Ditching the conventional static layout, this portfolio leverages interactive cards to showcase my skills, projects, and personality in an engaging and dynamic manner.',
-    image: "/projects/project-2.png",
-    link: "https://github.com/EMagesh1408",
+      "A full-stack employee management application developed based on a real-world requirement. It helps organisations manage employees, attendance, leave requests, teams and daily work activities through role-based dashboards — Admin, Team Head and Employee — with attendance check-in/check-out, leave application and approval, work assignment and status tracking, CSV, Excel and PDF attendance reports, and secure role-based access.",
+    image: "/projects/workforce360.png",
+    liveDemo: "https://workforce360-beta.vercel.app",
+    sourceCode: "https://github.com/EMagesh1408/Workforce360",
+    tech: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "Tailwind CSS",
+    ],
   },
   {
-    title: "Space Themed Website",
+    rank: "#3",
+    title: "Body Life Fitness Center",
     description:
-      'Embark on an interstellar journey with my "Space Themed Website", a mesmerizing space-themed website that invites you to explore the cosmic wonders beyond our world. Immerse yourself in an awe-inspiring digital experience that blends cutting-edge design with the mysteries of the universe.',
-    image: "/projects/project-3.png",
-    link: "https://github.com/EMagesh1408",
+      "A gym management and workout tracking system for a fitness centre — with JWT admin/member roles, live attendance check-in/check-out and a who's-inside view, and a smart weekly workout checklist where remaining exercises stay pending for the next session in the same week. Includes member profiles, daily/weekly/monthly attendance stats, permanent history and an admin panel for member management.",
+    image: "/projects/body-life.png",
+    liveDemo: "https://body-life-gym-website.vercel.app",
+    sourceCode: "https://github.com/EMagesh1408/BodyLife-Fitness-Center",
+    tech: [
+      "React",
+      "Vite",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+    ],
   },
 ] as const;
 
@@ -342,5 +378,5 @@ export const NAV_LINKS = [
 ] as const;
 
 export const LINKS = {
-  sourceCode: "https://github.com/EMagesh1408/Space-portfolio",
+  sourceCode: "https://github.com/EMagesh1408/Space-portfolio-updated",
 };

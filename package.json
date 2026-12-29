@@ -9,11 +9,11 @@
     "lint": "eslint ."
   },
   "author": {
-    "name": "Sanidhya Kumar Verma",
-    "email": "sanidhya.verma12345@gmail.com",
-    "url": "https://github.com/sanidhyy"
+    "name": "Magesh Kumar E",
+    "email": "magesshelango1408@gmail.com",
+    "url": "https://github.com/EMagesh1408"
   },
-  "description": "Welcome to my full stack Next.js 14 space portfolio.",
+  "description": "Magesh Kumar E — Space Portfolio (Next.js). Aspiring Full Stack Developer, BSc CS student at Guru Nanak College.",
   "keywords": [
     "reactjs",
     "nextjs",
@@ -48,23 +48,13 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sanidhyy/space-portfolioit"
+    "url": "https://github.com/EMagesh1408/Space-portfolio-updated.git"
   },
-  "homepage": "https://github.com/sanidhyy/space-portfolio#readme",
+  "homepage": "https://github.com/EMagesh1408/Space-portfolio-updated#readme",
   "bugs": {
-    "url": "https://github.com/sanidhyy/space-portfolio/issues",
-    "email": "sanidhya.verma12345@gmail.com"
+    "url": "https://github.com/EMagesh1408/Space-portfolio-updated/issues",
+    "email": "magesshelango1408@gmail.com"
   },
-  "funding": [
-    {
-      "type": "patreon",
-      "url": "https://www.patreon.com/sanidhy"
-    },
-    {
-      "type": "Buy me a coffee",
-      "url": "https://www.buymeacoffee.com/sanidhy"
-    }
-  ],
   "dependencies": {
     "@heroicons/react": "^2.2.0",
     "@react-three/drei": "^10.7.7",
