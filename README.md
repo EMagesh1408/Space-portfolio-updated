@@ -96,11 +96,11 @@ cd Space-portfolio-updated
 
 ## :camera: Screenshots:
 
-![GNC NPTEL Tracking System](/.github/images/img1.jpg "GNC NPTEL Tracking System")
+![Showcase your skills](/.github/images/img1.jpg "Showcase your skills")
 
-![Workforce360](/.github/images/img2.jpg "Workforce360")
+![Showcase your projects](/.github/images/img2.jpg "Showcase your projects")
 
-![Body Life Fitness Center](/.github/images/img3.jpg "Body Life Fitness Center")
+![Footer](/.github/images/img3.jpg "Footer")
 
 ## :briefcase: My Projects
 

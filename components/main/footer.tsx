@@ -4,7 +4,7 @@ import { FOOTER_DATA, SOCIALS } from "@/constants";
 
 export const Footer = () => {
   return (
-    <footer className="w-full text-gray-300">
+    <footer id="footer" className="w-full text-gray-300">
       <div className="mx-auto w-full max-w-7xl px-5 py-14 sm:px-8 lg:px-10">
         {/* Brand */}
         <div className="flex flex-col items-center text-center">
